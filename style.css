@@ -1,0 +1,42 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 10px;
+   color: white;
+ }
+body{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+   background: linear-gradient(135deg, #7C9ACB, #D29BB6);
+}
+
+ table {
+      border-collapse: collapse;
+      background-color: black;
+       border-radius: 2rem;
+    }
+    td, th {
+      padding: 1rem;
+      text-align: center;
+    }
+    .firstrow td{
+      font-size: 12rem;
+    }
+    .secondrow td{
+      font-size: 2rem;
+      padding-bottom: 2rem;
+      padding-right: 6rem;
+    }
+    caption{
+   color: black;
+   font-size: 10rem;
+    }
+    span{
+      font-size: 12rem;
+      color: #ccc;
+    }
+     
